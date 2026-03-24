@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hello World</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="title">Hello, World!</h1>
+  <button onclick="changeText()">Click me</button>
+
+  <script>
+    function changeText() {
+      document.getElementById("title").innerText = "You clicked the button!";
+    }
+  </script>
+</body>
+</html>
